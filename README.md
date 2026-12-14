@@ -8,7 +8,8 @@ Flutter ile geliştirilmiş Türkçe bir teknoloji kataloğu. 20 ürünü incele
 
 ### Ana sayfa
 
-![Mini Katalog ana sayfa](screenshots/home.webp)
+![Mini Katalog ana sayfa]( <img width="811" height="909" alt="image" src="https://github.com/user-attachments/assets/c9f9cd8b-3bfc-47ff-b487-0b31a97cd1b4" />
+)
 
 ### Ürün listesi ve ürün detayı
 
