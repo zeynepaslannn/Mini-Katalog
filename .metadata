@@ -20,12 +20,13 @@ migration:
       base_revision: adc901062556672b4138e18a4dc62a4be8f4b3c2
     - platform: ios
       create_revision: adc901062556672b4138e18a4dc62a4be8f4b3c2
-      base_revision: adc901062556672b4138e18e18c2a4be8f4b3c2
+      base_revision: adc901062556672b4138e18a4dc62a4be8f4b3c2
     - platform: web
       create_revision: adc901062556672b4138e18a4dc62a4be8f4b3c2
       base_revision: adc901062556672b4138e18a4dc62a4be8f4b3c2
 
   # User provided section
+  # List of local paths (relative to this file) that should be ignored by migrate.
   unmanaged_files:
     - 'lib/main.dart'
     - 'ios/Runner.xcodeproj/project.pbxproj'
