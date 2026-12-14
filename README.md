@@ -8,21 +8,19 @@ Flutter ile geliştirilmiş Türkçe bir teknoloji kataloğu. 20 ürünü incele
 
 ### Ana sayfa
 
-![Mini Katalog ana sayfa](<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/cbfbbc22-7293-4ca6-9130-b70c67da19b6" />
-
-)
+<img height="300" alt="Mini Katalog ana sayfa" src="https://github.com/user-attachments/assets/cbfbbc22-7293-4ca6-9130-b70c67da19b6" />
 
 ### Ürün listesi ve ürün detayı
 
-![Ürün listesi](screenshots/products.webp)
+<img height="300" alt="Ürün listesi" src="screenshots/products.webp" />
 
-![Ürün detayı](screenshots/detail.webp)
+<img height="300" alt="Ürün detayı" src="screenshots/detail.webp" />
 
 ### Favoriler ve sepet
 
-![Favoriler](screenshots/favorites.webp)
+<img height="300" alt="Favoriler" src="screenshots/favorites.webp" />
 
-![Sepet](screenshots/cart.webp)
+<img height="300" alt="Sepet" src="screenshots/cart.webp" />
 
 Ekran görüntüleri Flutter web sürümünden alınmıştır.
 
