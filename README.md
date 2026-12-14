@@ -1,5 +1,7 @@
 # Mini Katalog
 
+> **Teslim durumu:** Bu depoda şu anda README, Flutter yapılandırma dosyaları ve beş ekran görüntüsü bulunmaktadır. Flutter kaynak klasörleri (`lib/`, `assets/`, `test/`) ve `Mini_Katalog.html` çıktısı henüz depoya eklenmemiştir. Bu nedenle depo şu an tek başına derlenebilir/çalıştırılabilir tam proje değildir.
+
 Flutter ile geliştirilmiş Türkçe bir teknoloji kataloğu. 20 ürünü inceleyebilir, kategoriye göre filtreleyebilir, favorilerine ekleyebilir ve sepeti düzenleyebilirsin. Sipariş onayı yalnızca simülasyondur. Uygulama ödeme bilgisi istemez ve sipariş göndermez.
 
 ## Ekran görüntüleri
